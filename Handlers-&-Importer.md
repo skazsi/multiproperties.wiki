@@ -1,0 +1,11 @@
+# Available Handlers and Importers
+The _handlers_ are the main extensions for the **MultiProperties Editor**. While they let us generate different kind of output from the same **MultiProperties** content, until the _importers_ let us import content from different sources into the **MultiProperties**. Currently the following _handlers_ and _importers_ are available by the project, but you can also [create your own handler](ImplementingNewHandlerTutorial.md).
+
+| **Name** | **Plug-in** | **Description** | **Handler** | **Importer** |
+|:---------|:------------|:----------------|:------------|:-------------|
+| ![](https://raw.githubusercontent.com/skazsi/multiproperties/master/hu.skzs.multiproperties.handler.java/icons/java_prop.gif) [Java Properties](Properties Handler & Importer) | `hu.skzs.multiproperties.handler.java` | Provides the support of standard [Properites](http://docs.oracle.com/javase/tutorial/essential/environment/properties.html) format, which is frequently used for localization or build processes. | ![](images/checkboxon.gif) | ![](images/checkboxon.gif) |
+| ![](https://raw.githubusercontent.com/skazsi/multiproperties/master/hu.skzs.multiproperties.handler.text/icons/text.gif) [Text File](Text File Handler) | `hu.skzs.multiproperties.handler.text` | Able to produce text files by using different pattern and markers. Supports different encoding for the generated output file. | ![](images/checkboxon.gif) | ![](images/checkboxoff.gif) |
+
+You can get further information about the handlers and importers by clicking on their name.
+
+**Important:** The **MultiProperties Editor** does not contain any _handler_ or _importer_ by default. You need to install them explicitly by selecting the desired extension from the same [update site](https://raw.githubusercontent.com/skazsi/multiproperties/master/hu.skzs.multiproperties.updatesite/).
