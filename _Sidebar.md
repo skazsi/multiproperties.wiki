@@ -1,3 +1,6 @@
 * [Basic Features](Basic Features)
  * [Creating a new MultiProperties file](Creating a new MultiProperties file)
  * [Record Types](Record Types)
+* [Handlers & Importers](Handlers & Importers)
+ * [Properties Handler & Importer](Properties Handler & Importer)
+ * [Text File Handler](Text File Handler)
