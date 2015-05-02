@@ -4,3 +4,6 @@
 * [Handlers & Importers](https://github.com/skazsi/multiproperties/wiki/Handlers-&-Importer)
  * [Properties Handler & Importer](https://github.com/skazsi/multiproperties/wiki/Properties-Handler-&-Importer)
  * [Text File Handler](https://github.com/skazsi/multiproperties/wiki/Text-File-Handler)
+* Advance Features
+ * [Importing Content](https://github.com/skazsi/multiproperties/wiki/Importing-content)
+ * [Text File Handler](https://github.com/skazsi/multiproperties/wiki/Text-File-Handler)
