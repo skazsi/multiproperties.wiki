@@ -6,4 +6,4 @@
  * [Text File Handler](https://github.com/skazsi/multiproperties/wiki/Text-File-Handler)
 * Advance Features
  * [Importing Content](https://github.com/skazsi/multiproperties/wiki/Importing-content)
- * [Text File Handler](https://github.com/skazsi/multiproperties/wiki/Text-File-Handler)
+ * [Command line usage of Handlers](https://github.com/skazsi/multiproperties/wiki/Command-line-usage-of-Handlers)
